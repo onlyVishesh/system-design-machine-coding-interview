@@ -5,3 +5,7 @@ What happens if two buyers claim the last seat at exactly the same time? A diagr
 Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small trace you can work through by hand and questions to ask a partner. The targets and examples are interview assumptions, not production benchmarks.
 
 > History note — This teaching sequence was reconstructed on December 15, 2026. Both author and committer dates represent chapter milestones from November 2 through December 15, not the original publication dates.
+
+## High-level design (HLD)
+
+- [URL shortener](high-level-design/url-shortener/) · Medium · 45 min

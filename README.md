@@ -9,3 +9,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 ## High-level design (HLD)
 
 - [URL shortener](high-level-design/url-shortener/) · Medium · 45 min
+- [Distributed rate limiter](high-level-design/rate-limiter/) · Easy · 60 min

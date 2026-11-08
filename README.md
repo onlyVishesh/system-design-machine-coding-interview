@@ -12,3 +12,7 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 - [Distributed rate limiter](high-level-design/rate-limiter/) · Easy · 60 min
 - [Ticket booking](high-level-design/ticket-booking/) · Hard · 60 min
 - [Notification system](high-level-design/notification-system/) · Medium · 50 min
+
+## Low-level design (LLD)
+
+- [Parking lot](low-level-design/parking-lot/) · Medium · 45 min

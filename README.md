@@ -16,3 +16,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 ## Low-level design (LLD)
 
 - [Parking lot](low-level-design/parking-lot/) · Medium · 45 min
+- [Shopping cart](low-level-design/shopping-cart/) · Medium · 45 min

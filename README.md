@@ -17,3 +17,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 
 - [Parking lot](low-level-design/parking-lot/) · Medium · 45 min
 - [Shopping cart](low-level-design/shopping-cart/) · Medium · 45 min
+- [Elevator system](low-level-design/elevator-system/) · Hard · 60 min

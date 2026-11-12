@@ -19,3 +19,7 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 - [Shopping cart](low-level-design/shopping-cart/) · Medium · 45 min
 - [Elevator system](low-level-design/elevator-system/) · Hard · 60 min
 - [Library management](low-level-design/library-management/) · Medium · 45 min
+
+## Machine coding
+
+- [In-memory key-value store](machine-coding/key-value-store/) · Medium · 45 min

@@ -23,3 +23,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 ## Machine coding
 
 - [In-memory key-value store](machine-coding/key-value-store/) · Medium · 45 min
+- [Pub/sub broker](machine-coding/pub-sub-broker/) · Hard · 60 min

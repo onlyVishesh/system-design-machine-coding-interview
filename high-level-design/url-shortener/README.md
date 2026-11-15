@@ -18,3 +18,19 @@ A campaign link will appear on a stadium screen. Design a service that creates s
 
 - Plan for 50,000 redirects/s and 50 creations/s.
 - Target p95 redirect latency below 100 ms and revocation within 30 seconds.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Creator --> API --> DB[(Alias registry)]
+    Visitor --> Edge --> Cache
+    Cache -->|miss| DB
+    API -->|purge| Edge
+```
+
+## Design considerations
+
+Seven base62 characters give about 3.52 trillion possibilities. Random identifiers still collide. Insert under a unique constraint and retry generated aliases only. A requested alias collision should be visible to the caller.
+
+Use a 302 and bound the lifetime of every cached redirect by the earlier of expiry and the revocation budget. Purge on disable. A permanent browser redirect can outlive the service’s control.

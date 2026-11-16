@@ -18,3 +18,19 @@ Protect a checkout API with per-customer quotas. Start with a single process, th
 
 - Keep the decision within a 5 ms regional budget at p95.
 - Bound idle state and prevent concurrent workers spending the same token.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Client --> Gateway --> Policy
+    Policy -->|atomic decision| Store[(Quota state)]
+    Gateway -->|allowed| Checkout
+    Gateway -->|limited| Retry[HTTP 429]
+```
+
+## Design considerations
+
+A fixed counter resets at the boundary. A sliding log drops timestamps at or before now minus the window, then counts admitted requests. A token bucket refills up to capacity before spending one token. Keep fractional credit.
+
+Use a single atomic operation per key with an authoritative clock. Expire a bucket only after it would be full. Regional copies can overspend unless each region gets part of the budget.

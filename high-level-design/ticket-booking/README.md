@@ -18,3 +18,19 @@ Two buyers choose seat C7 from a stale map. Give the winner five minutes to pay 
 
 - Never issue two tickets for one seat and show.
 - Keep browsing available if the write path is overloaded.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Browse --> Map[Cached seat map]
+    Buyer --> Booking --> Seats[(Seat and hold records)]
+    Payments --> Booking
+    Seats --> Outbox --> Tickets
+```
+
+## Design considerations
+
+The primary key is show plus seat. Claim with a conditional write when free or expired. Issue a new hold ID on every acquisition. A release or confirmation must match this ID, even when the buyer is the same.
+
+Use database time and a half-open hold interval. Write the ticket and outbox record in one transaction. A sweeper improves housekeeping but does not decide correctness.

@@ -18,3 +18,20 @@ A shipment event triggers email and push notifications. The push provider is hea
 
 - Absorb 10,000 events/s in a burst.
 - Avoid head-of-line blocking across providers and keep personal data out of logs.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Events --> Router --> Preferences
+    Router --> EmailQueue --> EmailWorker
+    Router --> PushQueue --> PushWorker
+    EmailWorker --> Ledger[(Delivery attempts)]
+    PushWorker --> Ledger
+```
+
+## Design considerations
+
+Use a stable key made from event, recipient and channel. Persist delivery intents before acknowledging input. Recheck opt-outs before sending. Apply per-provider backoff with jitter and cap retries.
+
+A timeout may mean the provider accepted a message. Send its idempotency key again when supported. Without that support, explain the tradeoff between possible loss and duplicates.

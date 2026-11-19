@@ -18,3 +18,18 @@ Assign a vehicle to the nearest compatible space and issue a ticket that can be 
 
 - Keep allocation logarithmic in the number of spaces.
 - Prevent simultaneous entrances assigning the same space.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Gate --> Lot --> Index[Free spaces by size]
+    Lot --> Tickets[(Open tickets)]
+    Lot --> FeePolicy
+```
+
+## Design considerations
+
+Maintain a sorted set per size keyed by walking distance and space ID. Choose the first compatible size, then the nearest space in that set. Update the free index and ticket together.
+
+Charge two credits per started hour with a one-hour minimum. Freeze the receipt when the ticket closes. A second exit must not release a space now held by someone else.

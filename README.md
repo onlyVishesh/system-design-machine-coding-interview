@@ -29,3 +29,5 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 ## Review material
 
 - [Design patterns with a pricing example](design-patterns/)
+
+- [From diagram to executable test](practice-notes.md)

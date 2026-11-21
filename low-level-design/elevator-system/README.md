@@ -18,3 +18,19 @@ Model two elevators serving ten floors. A rider calls from floor 4 going up whil
 
 - Use deterministic decisions for repeatable simulations.
 - Under finite demand, every reachable pending stop must eventually be served.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Hall --> Dispatcher --> CarA
+    Dispatcher --> CarB
+    CarA --> StopsA[Ordered stops A]
+    CarB --> StopsB[Ordered stops B]
+```
+
+## Design considerations
+
+Separate assignment from motion. Prefer a car already approaching in the requested direction, then an idle car, then one that must reverse. Break ties by distance and ID.
+
+Drive each car with discrete ticks. Process door close before motion and forbid a move with open doors. Requeue hall calls when a car becomes unavailable.

@@ -18,3 +18,18 @@ Implement a store with expiring values. Overwriting a key must make its previous
 
 - Target expected constant-time reads with lazy expiry.
 - Explain how to reclaim expired keys that are never read.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Commands --> Store --> Values[(Key map)]
+    Clock --> Store
+    Store --> Expiry[Deadline heap]
+```
+
+## Design considerations
+
+Store value, deadline and a unique version in each entry. On GET, discard expired entries before returning. Use a fake clock in tests.
+
+A heap entry contains deadline, key and version. A background sweep removes the key only if versions still match. Rebuild the heap periodically if hot keys create too many obsolete records.

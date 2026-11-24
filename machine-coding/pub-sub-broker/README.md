@@ -18,3 +18,20 @@ Build an append-only topic where two subscribers progress independently and can 
 
 - Preserve order within a topic.
 - Bound memory by trimming only the acknowledged prefix for all active subscribers.
+
+## Architecture diagram
+
+```mermaid
+flowchart LR
+    Publisher --> Log[(Topic log)]
+    Log --> A[Subscriber A]
+    Log --> B[Subscriber B]
+    A --> Cursors
+    B --> Cursors
+```
+
+## Design considerations
+
+Use absolute offsets and one next offset per subscription. Allow one outstanding message per subscriber. An acknowledgement of the next expected offset advances it by one. Ignore older offsets and reject future ones.
+
+A lost acknowledgement causes redelivery. Consumers that charge money must deduplicate by stable message ID. Retaining every message forever for one disconnected reader needs a policy.

@@ -35,3 +35,19 @@ flowchart LR
 Use a stable key made from event, recipient and channel. Persist delivery intents before acknowledging input. Recheck opt-outs before sending. Apply per-provider backoff with jitter and cap retries.
 
 A timeout may mean the provider accepted a message. Send its idempotency key again when supported. Without that support, explain the tradeoff between possible loss and duplicates.
+
+## Sample inputs and outputs
+
+```text
+event E7, user U4 opts into both → two intents
+push succeeds, email returns 503 → retry email only
+duplicate E7 → no new intents
+U4 opts out before retry → suppress pending email
+```
+
+## Interview follow-up questions
+
+- How would you prioritize password resets over a newsletter?
+- How much backlog builds up during the outage at 200 emails/s?
+
+[Return to the problem index](../../README.md)

@@ -33,3 +33,19 @@ flowchart LR
 Maintain a sorted set per size keyed by walking distance and space ID. Choose the first compatible size, then the nearest space in that set. Update the free index and ticket together.
 
 Charge two credits per started hour with a one-hour minimum. Freeze the receipt when the ticket closes. A second exit must not release a space now held by someone else.
+
+## Sample inputs and outputs
+
+```text
+enter small car at 09:00 → compact C1, ticket T1
+exit T1 at 10:01 → 4 credits
+enter another car → C1, ticket T2
+repeat exit T1 → same receipt, T2 still active
+```
+
+## Interview follow-up questions
+
+- How would you reserve accessible spaces?
+- How would you recover the free index from stored tickets?
+
+[Return to the problem index](../../README.md)

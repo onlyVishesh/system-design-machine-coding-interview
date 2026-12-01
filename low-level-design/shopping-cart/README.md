@@ -33,3 +33,19 @@ flowchart LR
 Keep quantities on cart lines and prices in a versioned price list. Apply discount strategies to a fresh subtotal. Round down each discount in cents, and cap the final discount at the amount still due.
 
 For returns, allocate a basket coupon across eligible lines proportionally. Distribute leftover cents by largest remainder, breaking ties by stable line ID.
+
+## Sample inputs and outputs
+
+```text
+two items at 501 cents each → 1002
+10 percent line discount → subtract 100
+200 cent coupon → total 702
+quote again → total 702
+```
+
+## Interview follow-up questions
+
+- What should happen if a price changes during checkout?
+- How would you test that a full refund sums to exactly the amount charged?
+
+[Return to the problem index](../../README.md)

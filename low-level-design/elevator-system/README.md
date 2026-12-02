@@ -34,3 +34,20 @@ flowchart LR
 Separate assignment from motion. Prefer a car already approaching in the requested direction, then an idle car, then one that must reverse. Break ties by distance and ID.
 
 Drive each car with discrete ticks. Process door close before motion and forbid a move with open doors. Requeue hall calls when a car becomes unavailable.
+
+## Sample inputs and outputs
+
+```text
+A at 6 moving down to 2, B idle at 1
+call 4 up → B assigned
+repeat call 4 up → still one stop
+B reaches 4 → open doors
+rider selects 8 → close doors before moving
+```
+
+## Interview follow-up questions
+
+- When does direction preference hurt wait times?
+- How would you measure starvation under continuous arrivals?
+
+[Return to the problem index](../../README.md)

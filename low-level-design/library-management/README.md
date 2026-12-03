@@ -33,3 +33,19 @@ flowchart LR
 Model Title, Copy, Loan and Hold separately. Keep one active loan per copy. On return, atomically close the loan and reserve the copy for the oldest eligible request.
 
 Use a clock to expire an unclaimed reservation. Guard expiry with the current hold ID so a late timer cannot invalidate a replacement.
+
+## Sample inputs and outputs
+
+```text
+copy C9 loaned to Ana, Ben and Cai waiting
+return L1 at 10:00 → reserve C9 for Ben
+return L1 again → Ben still first
+next day at 10:00 without pickup → offer C9 to Cai
+```
+
+## Interview follow-up questions
+
+- What if another copy is returned at the same time?
+- How should renewals interact with the queue?
+
+[Return to the problem index](../../README.md)

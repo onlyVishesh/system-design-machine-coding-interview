@@ -33,3 +33,19 @@ flowchart LR
 Store value, deadline and a unique version in each entry. On GET, discard expired entries before returning. Use a fake clock in tests.
 
 A heap entry contains deadline, key and version. A background sweep removes the key only if versions still match. Rebuild the heap periodically if hot keys create too many obsolete records.
+
+## Sample inputs and outputs
+
+```text
+t=0 SET a red TTL 5 → OK
+t=3 SET a blue TTL 10 → OK
+t=5 GET a → blue
+t=13 GET a → missing
+```
+
+## Interview follow-up questions
+
+- What breaks if a deleted key reuses version one?
+- How would you persist TTL across restarts?
+
+[Return to the problem index](../../README.md)

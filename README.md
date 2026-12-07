@@ -31,3 +31,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 - [Design patterns with a pricing example](design-patterns/)
 
 - [From diagram to executable test](practice-notes.md)
+- [Company preparation and original rehearsals](company-preparation/)

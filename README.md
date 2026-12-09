@@ -33,3 +33,4 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 - [From diagram to executable test](practice-notes.md)
 - [Company preparation and original rehearsals](company-preparation/)
 - [Capacity formulas and code review checklist](interview-cheatsheets/)
+- [Two mock interviews and scoring rubrics](mock-interviews/)

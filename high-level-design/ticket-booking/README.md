@@ -51,3 +51,7 @@ t=302 confirm H2 twice → one ticket
 - How does your design recover if the process dies after committing the sale?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/seat-reservations). Use the project brief for the exact implementation contract.

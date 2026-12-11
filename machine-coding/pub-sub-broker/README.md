@@ -51,3 +51,7 @@ poll B → X
 - How could multiple in-flight messages preserve a contiguous acknowledgement boundary?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/pub-sub-broker). Use the project brief for the exact implementation contract.

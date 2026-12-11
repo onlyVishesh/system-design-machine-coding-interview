@@ -50,3 +50,7 @@ C → missing from provider, D → unexpected
 - How would you distinguish a partial refund from a second capture?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/payment-reconciler). Use the project brief for the exact implementation contract.

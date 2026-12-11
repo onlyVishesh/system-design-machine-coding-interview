@@ -49,3 +49,7 @@ t=13 GET a → missing
 - How would you persist TTL across restarts?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/in-memory-kv-store). Use the project brief for the exact implementation contract.

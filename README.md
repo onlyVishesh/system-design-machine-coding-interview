@@ -34,3 +34,11 @@ Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small tr
 - [Company preparation and original rehearsals](company-preparation/)
 - [Capacity formulas and code review checklist](interview-cheatsheets/)
 - [Two mock interviews and scoring rubrics](mock-interviews/)
+
+## Practice on BuildRound
+
+I built [BuildRound](https://www.buildround.in/?utm_source=github&utm_medium=referral&utm_campaign=practice_repo) to connect system design decisions with working code. [Browse 28 projects](https://www.buildround.in/guides), sketch a design, implement it in Python, Java, Go, C++ or TypeScript and review the test results.
+
+Start with the [rate limiter](https://www.buildround.in/guides/rate-limiter). Predict which requests will pass before running your implementation. Then change just one timestamp and explain the difference.
+
+The lessons here are independent exercises. Parking, elevators, library management and notifications link to related projects that isolate one part of the design.

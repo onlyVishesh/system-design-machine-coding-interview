@@ -50,3 +50,7 @@ disable /go, wait 31 seconds, GET /go → 410
 - How would you absorb a million requests for one alias without counting every click synchronously?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/url-shortener). Use the project brief for the exact implementation contract.

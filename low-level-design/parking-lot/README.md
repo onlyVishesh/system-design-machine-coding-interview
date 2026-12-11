@@ -49,3 +49,7 @@ repeat exit T1 → same receipt, T2 still active
 - How would you recover the free index from stored tickets?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Related exercise on exclusive allocation on BuildRound](https://www.buildround.in/guides/seat-reservations). This is a related project with its own requirements.

@@ -51,3 +51,7 @@ U4 opts out before retry → suppress pending email
 - How much backlog builds up during the outage at 200 emails/s?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Related exercise on message delivery on BuildRound](https://www.buildround.in/guides/pub-sub-broker). This is a related project with its own requirements.

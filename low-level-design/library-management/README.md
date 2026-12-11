@@ -49,3 +49,7 @@ next day at 10:00 without pickup → offer C9 to Cai
 - How should renewals interact with the queue?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Related exercise on inventory accounting on BuildRound](https://www.buildround.in/guides/inventory-ledger). This is a related project with its own requirements.

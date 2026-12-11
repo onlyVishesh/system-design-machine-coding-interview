@@ -51,3 +51,7 @@ rider selects 8 → close doors before moving
 - How would you measure starvation under continuous arrivals?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Related exercise on scheduling on BuildRound](https://www.buildround.in/guides/transform-scheduler). This is a related project with its own requirements.

@@ -49,3 +49,7 @@ quote again → total 702
 - How would you test that a full refund sums to exactly the amount charged?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/shopping-cart). Use the project brief for the exact implementation contract.

@@ -50,3 +50,7 @@ full bucket, capacity 2, refill 1/s → allow, allow, deny until 10.8
 - Which endpoints should reject traffic when the quota store is unavailable?
 
 [Return to the problem index](../../README.md)
+
+## Practice
+
+[Practice this topic on BuildRound](https://www.buildround.in/guides/rate-limiter). Use the project brief for the exact implementation contract.

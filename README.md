@@ -42,3 +42,7 @@ I built [BuildRound](https://www.buildround.in/?utm_source=github&utm_medium=ref
 Start with the [rate limiter](https://www.buildround.in/guides/rate-limiter). Predict which requests will pass before running your implementation. Then change just one timestamp and explain the difference.
 
 The lessons here are independent exercises. Parking, elevators, library management and notifications link to related projects that isolate one part of the design.
+
+![BuildRound practice catalog](images/catalog.png)
+
+![Project selection on BuildRound](images/projects.png)

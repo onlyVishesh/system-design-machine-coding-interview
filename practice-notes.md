@@ -14,3 +14,5 @@ Take the last-seat design. Draw a box around the booking service and leave every
 A useful practice workspace should let you keep the diagram, run the trace and compare the result to your original assumption. You can also do this on paper. Hide the expected column and predict the state after each command.
 
 [Read the full ticket problem](high-level-design/ticket-booking/)
+
+[Development notes](progress.md)

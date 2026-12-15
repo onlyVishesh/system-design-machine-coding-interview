@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Low-level design (LLD) / 05
+
 # Parking lot
 
-**Medium · 45 minutes**
+**[Related project on BuildRound · Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)**  ·  [Read the project guide](https://www.buildround.in/guides/seat-reservations)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Can two gates assign one space?**
+> Treat each seat as a parking space and try two competing holds. Design vehicle size and pricing rules separately.
+
+[![Seat Reservations concept diagram on BuildRound](../../images/diagrams/seat-reservations.svg)](https://www.buildround.in/?detail=seat-reservations)
 
 ## Problem statement
 
@@ -48,8 +55,14 @@ repeat exit T1 → same receipt, T2 still active
 - How would you reserve accessible spaces?
 - How would you recover the free index from stored tickets?
 
-[Return to the problem index](../../README.md)
+## Related BuildRound project
 
-## Practice
+**[Open Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)** · [Examples and requirements](https://www.buildround.in/guides/seat-reservations)
 
-[Related exercise on exclusive allocation on BuildRound](https://www.buildround.in/guides/seat-reservations). This is a related project with its own requirements.
+[![Seat Reservations assignment and deliverables from BuildRound](../../images/briefs/seat-reservations.png)](https://www.buildround.in/?detail=seat-reservations)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Shopping cart →](../../low-level-design/shopping-cart/)

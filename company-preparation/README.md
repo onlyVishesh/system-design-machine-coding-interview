@@ -25,3 +25,5 @@ Read the [official technical interviewing guidance](https://careers.microsoft.co
 Record the first ambiguous requirement, first failing test and one alternative design you rejected. Repeat the weakest section without notes.
 
 [Problem index](../README.md)
+
+[Practice Pub/Sub Broker](https://www.buildround.in/?detail=pub-sub-broker) · [Practice In-memory KV Store](https://www.buildround.in/?detail=in-memory-kv-store)

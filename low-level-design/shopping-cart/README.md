@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Low-level design (LLD) / 06
+
 # Shopping cart
 
-**Medium · 45 minutes**
+**[Practice now on BuildRound · Shopping Cart ↗](https://www.buildround.in/?detail=shopping-cart)**  ·  [Read the project guide](https://www.buildround.in/guides/shopping-cart)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **What changes when a line item disappears?**
+> Remove a product, add it again and check its position and subtotal. Extend the model with discounts on paper.
+
+[![Shopping Cart concept diagram on BuildRound](../../images/diagrams/shopping-cart.svg)](https://www.buildround.in/?detail=shopping-cart)
 
 ## Problem statement
 
@@ -48,8 +55,14 @@ quote again → total 702
 - What should happen if a price changes during checkout?
 - How would you test that a full refund sums to exactly the amount charged?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open Shopping Cart ↗](https://www.buildround.in/?detail=shopping-cart)** · [Examples and requirements](https://www.buildround.in/guides/shopping-cart)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/shopping-cart). Use the project brief for the exact implementation contract.
+[![Shopping Cart assignment and deliverables from BuildRound](../../images/briefs/shopping-cart.png)](https://www.buildround.in/?detail=shopping-cart)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Elevator system →](../../low-level-design/elevator-system/)

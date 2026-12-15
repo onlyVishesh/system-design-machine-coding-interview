@@ -10,7 +10,7 @@ Before naming a pattern, explain which requirement changed. A parking lot with o
 | Notify several readers of one event | Observer | subscribe and unsubscribe by identity | A callback removes another callback during dispatch |
 | Save a booking independently of storage choice | Repository | claim(seat, expectedVersion) succeeds once | Two writers both succeed |
 
-## Worked example — pricing strategies
+## Worked example · pricing strategies
 
 A car stays 61 minutes. The ordinary tariff charges 200 cents per started hour. A special event costs 350 cents for the entire stay.
 
@@ -22,4 +22,6 @@ close(ticket, tariff) = store receipt once using tariff(ticket.minutes)
 
 The two quotes are 400 and 350 cents. Close the ticket under the event tariff. Retry after the event ends. The saved receipt must still say 350. The strategy calculates a price. The ticket service owns idempotency.
 
-**Exercise** — Change the [shopping cart](../low-level-design/shopping-cart/) so that discounts can be reordered. Find a basket where a fixed discount and a percentage discount do not commute.
+**Exercise** · Change the [shopping cart](../low-level-design/shopping-cart/) so that discounts can be reordered. Find a basket where a fixed discount and a percentage discount do not commute.
+
+[Practice Shopping Cart on BuildRound](https://www.buildround.in/?detail=shopping-cart) · [All lessons](../README.md)

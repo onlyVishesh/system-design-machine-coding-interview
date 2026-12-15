@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Machine coding / 11
+
 # Payment reconciler
 
-**Hard · 60 minutes**
+**[Practice now on BuildRound · Payment Reconciler ↗](https://www.buildround.in/?detail=payment-reconciler)**  ·  [Read the project guide](https://www.buildround.in/guides/payment-reconciler)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Is a duplicate payment always a retry?**
+> Replay a payment ID first with the same amount, then with a different amount. Compare the resulting balances.
+
+[![Payment Reconciler concept diagram on BuildRound](../../images/diagrams/payment-reconciler.svg)](https://www.buildround.in/?detail=payment-reconciler)
 
 ## Problem statement
 
@@ -49,8 +56,14 @@ C → missing from provider, D → unexpected
 - How do you handle a settlement file that arrives a day late?
 - How would you distinguish a partial refund from a second capture?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open Payment Reconciler ↗](https://www.buildround.in/?detail=payment-reconciler)** · [Examples and requirements](https://www.buildround.in/guides/payment-reconciler)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/payment-reconciler). Use the project brief for the exact implementation contract.
+[![Payment Reconciler assignment and deliverables from BuildRound](../../images/briefs/payment-reconciler.png)](https://www.buildround.in/?detail=payment-reconciler)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · URL shortener →](../../high-level-design/url-shortener/)

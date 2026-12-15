@@ -1,10 +1,10 @@
 # Mock interviews
 
-## Round one — 45 minutes of machine coding
+## Round one · 45 minutes of machine coding
 
 Give the candidate the [seat reservation brief](../mock.md). Hide the expected trace for the first 25 minutes. At minute 30, ask what happens if the buyer retries after the server commits but before the response arrives.
 
-## Round two — 60 minutes of system design
+## Round two · 60 minutes of system design
 
 Give only this prompt to begin. A stadium releases tickets at noon. Design a waiting room and a booking service.
 
@@ -19,3 +19,5 @@ Give only this prompt to begin. A stadium releases tickets at noon. Design a wai
 Score each row from zero to two. Zero means missed, one means explained after prompting, two means independently demonstrated. Pick the lowest row and repeat it with a different failure.
 
 [Detailed solution](../design.md) · [Problem index](../README.md)
+
+[Open Seat Reservations](https://www.buildround.in/?detail=seat-reservations) · [Start the interview timer](https://www.buildround.in/tools#mock)

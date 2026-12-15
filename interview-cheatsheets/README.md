@@ -14,14 +14,16 @@ GB and Mbps use decimal units. Add overhead for indexes, protocol headers, backu
 
 ## Questions to ask at the whiteboard
 
-- **Cache** — How stale can a read be? Can an in-flight miss repopulate a deleted value?
-- **Queue** — Who owns a message when the consumer crashes before acknowledgement?
-- **Database** — Which constraint rejects the second writer? Is the failure observable to callers?
-- **Retry** — Does the key identify the user and request? What if the payload changes under the same key?
-- **Time** — Who owns the clock? What happens exactly at the deadline?
+- **Cache** · How stale can a read be? Can an in-flight miss repopulate a deleted value?
+- **Queue** · Who owns a message when the consumer crashes before acknowledgement?
+- **Database** · Which constraint rejects the second writer? Is the failure observable to callers?
+- **Retry** · Does the key identify the user and request? What if the payload changes under the same key?
+- **Time** · Who owns the clock? What happens exactly at the deadline?
 
 ## Code review in two minutes
 
 Test empty input, one item, duplicate commands, out-of-order events, the exact boundary and two actors racing. State time and space complexity, including any sort performed for deterministic output.
 
 [Problem index](../README.md)
+
+[Try the capacity calculator](https://www.buildround.in/tools) · [Experiment with sharding](https://www.buildround.in/tools#sharding)

@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Low-level design (LLD) / 07
+
 # Elevator system
 
-**Hard · 60 minutes**
+**[Related project on BuildRound · Pixel Job Scheduler ↗](https://www.buildround.in/?detail=transform-scheduler)**  ·  [Read the project guide](https://www.buildround.in/guides/transform-scheduler)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **When should a car reverse direction?**
+> Practice queue ordering and clock advancement with pixel jobs. Then compare FIFO with the direction-aware elevator dispatcher.
+
+[![Pixel Job Scheduler concept diagram on BuildRound](../../images/diagrams/transform-scheduler.svg)](https://www.buildround.in/?detail=transform-scheduler)
 
 ## Problem statement
 
@@ -50,8 +57,14 @@ rider selects 8 → close doors before moving
 - When does direction preference hurt wait times?
 - How would you measure starvation under continuous arrivals?
 
-[Return to the problem index](../../README.md)
+## Related BuildRound project
 
-## Practice
+**[Open Pixel Job Scheduler ↗](https://www.buildround.in/?detail=transform-scheduler)** · [Examples and requirements](https://www.buildround.in/guides/transform-scheduler)
 
-[Related exercise on scheduling on BuildRound](https://www.buildround.in/guides/transform-scheduler). This is a related project with its own requirements.
+[![Pixel Job Scheduler assignment and deliverables from BuildRound](../../images/briefs/transform-scheduler.png)](https://www.buildround.in/?detail=transform-scheduler)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Library management →](../../low-level-design/library-management/)

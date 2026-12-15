@@ -11,7 +11,7 @@ Serve a cached map for browsing. Treat it as a hint. Send hold requests to the b
 3. Confirm only the matching unexpired hold. Record the provider event ID once. A late payment for a superseded hold needs reconciliation, never a change of owner.
 4. Publish confirmed bookings through an outbox. Consumers deduplicate by event ID. A broker outage delays notifications without rolling back a sale.
 
-**Follow-up** — For adjacent seats, lock rows in a consistent order and commit the group together. What happens to throughput when one group is contended?
+**Follow-up** · For adjacent seats, lock rows in a consistent order and commit the group together. What happens to throughput when one group is contended?
 
 ## Low-level design
 

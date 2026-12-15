@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / High-level design (HLD) / 04
+
 # Notification system
 
-**Medium · 50 minutes**
+**[Related project on BuildRound · Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)**  ·  [Read the project guide](https://www.buildround.in/guides/pub-sub-broker)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 50 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **How do you keep a slow subscriber from blocking others?**
+> Use the broker to practice message delivery and acknowledgements. Provider retries and opt-outs belong to the design exercise.
+
+[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](https://www.buildround.in/?detail=pub-sub-broker)
 
 ## Problem statement
 
@@ -50,8 +57,14 @@ U4 opts out before retry → suppress pending email
 - How would you prioritize password resets over a newsletter?
 - How much backlog builds up during the outage at 200 emails/s?
 
-[Return to the problem index](../../README.md)
+## Related BuildRound project
 
-## Practice
+**[Open Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)** · [Examples and requirements](https://www.buildround.in/guides/pub-sub-broker)
 
-[Related exercise on message delivery on BuildRound](https://www.buildround.in/guides/pub-sub-broker). This is a related project with its own requirements.
+[![Pub/Sub Broker assignment and deliverables from BuildRound](../../images/briefs/pub-sub-broker.png)](https://www.buildround.in/?detail=pub-sub-broker)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Parking lot →](../../low-level-design/parking-lot/)

@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Low-level design (LLD) / 08
+
 # Library management
 
-**Medium · 45 minutes**
+**[Related project on BuildRound · Inventory Ledger ↗](https://www.buildround.in/?detail=inventory-ledger)**  ·  [Read the project guide](https://www.buildround.in/guides/inventory-ledger)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Can one return release two copies?**
+> Use inventory versions to reject a stale update. Model the library’s reader waitlist separately.
+
+[![Inventory Ledger concept diagram on BuildRound](../../images/diagrams/inventory-ledger.svg)](https://www.buildround.in/?detail=inventory-ledger)
 
 ## Problem statement
 
@@ -48,8 +55,14 @@ next day at 10:00 without pickup → offer C9 to Cai
 - What if another copy is returned at the same time?
 - How should renewals interact with the queue?
 
-[Return to the problem index](../../README.md)
+## Related BuildRound project
 
-## Practice
+**[Open Inventory Ledger ↗](https://www.buildround.in/?detail=inventory-ledger)** · [Examples and requirements](https://www.buildround.in/guides/inventory-ledger)
 
-[Related exercise on inventory accounting on BuildRound](https://www.buildround.in/guides/inventory-ledger). This is a related project with its own requirements.
+[![Inventory Ledger assignment and deliverables from BuildRound](../../images/briefs/inventory-ledger.png)](https://www.buildround.in/?detail=inventory-ledger)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · In-memory key-value store →](../../machine-coding/key-value-store/)

@@ -21,8 +21,8 @@ Give yourself one point each for a clear expiry contract, a deterministic retry,
 
 ## Try the same technique elsewhere
 
-- URL shortener — inject a collision. Can an old link ever change destination?
-- Key-value store — overwrite a key before its TTL. Can the previous expiry delete the new value?
-- Pub/sub broker — lose an acknowledgement. Can a consumer process a redelivery safely?
+- URL shortener · inject a collision. Can an old link ever change destination?
+- Key-value store · overwrite a key before its TTL. Can the previous expiry delete the new value?
+- Pub/sub broker · lose an acknowledgement. Can a consumer process a redelivery safely?
 
 For company preparation, compare the role description with the public [Amazon software development interview topics](https://www.amazon.jobs/content/en/how-we-hire/interview-prep/software-development-topics) or [Microsoft technical interview guidance](https://careers.microsoft.com/v2/global/en/technical-interviewing). Choose one follow-up to rehearse. These exercises are original practice prompts.

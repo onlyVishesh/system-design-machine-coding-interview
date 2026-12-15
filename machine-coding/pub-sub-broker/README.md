@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Machine coding / 10
+
 # Pub/sub broker
 
-**Hard · 60 minutes**
+**[Practice now on BuildRound · Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)**  ·  [Read the project guide](https://www.buildround.in/guides/pub-sub-broker)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **What if an acknowledgement disappears?**
+> Follow one message through delivery and rejection. Inspect what each subscriber can fetch next.
+
+[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](https://www.buildround.in/?detail=pub-sub-broker)
 
 ## Problem statement
 
@@ -50,8 +57,14 @@ poll B → X
 - What happens to a slow subscriber at a retention limit?
 - How could multiple in-flight messages preserve a contiguous acknowledgement boundary?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)** · [Examples and requirements](https://www.buildround.in/guides/pub-sub-broker)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/pub-sub-broker). Use the project brief for the exact implementation contract.
+[![Pub/Sub Broker assignment and deliverables from BuildRound](../../images/briefs/pub-sub-broker.png)](https://www.buildround.in/?detail=pub-sub-broker)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Payment reconciler →](../../machine-coding/payment-reconciler/)

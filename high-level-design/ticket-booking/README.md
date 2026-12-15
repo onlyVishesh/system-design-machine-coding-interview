@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / High-level design (HLD) / 03
+
 # Ticket booking
 
-**Hard · 60 minutes**
+**[Practice now on BuildRound · Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)**  ·  [Read the project guide](https://www.buildround.in/guides/seat-reservations)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Who gets the last seat?**
+> Trace one confirmation exactly at expiry. Check the project’s boundary rule before you implement it.
+
+[![Seat Reservations concept diagram on BuildRound](../../images/diagrams/seat-reservations.svg)](https://www.buildround.in/?detail=seat-reservations)
 
 ## Problem statement
 
@@ -50,8 +57,14 @@ t=302 confirm H2 twice → one ticket
 - How would you claim adjacent seats all or nothing?
 - How does your design recover if the process dies after committing the sale?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)** · [Examples and requirements](https://www.buildround.in/guides/seat-reservations)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/seat-reservations). Use the project brief for the exact implementation contract.
+[![Seat Reservations assignment and deliverables from BuildRound](../../images/briefs/seat-reservations.png)](https://www.buildround.in/?detail=seat-reservations)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Notification system →](../../high-level-design/notification-system/)

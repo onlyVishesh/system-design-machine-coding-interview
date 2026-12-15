@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / Machine coding / 09
+
 # In-memory key-value store
 
-**Medium · 45 minutes**
+**[Practice now on BuildRound · In-memory KV Store ↗](https://www.buildround.in/?detail=in-memory-kv-store)**  ·  [Read the project guide](https://www.buildround.in/guides/in-memory-kv-store)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Can an old timer delete a new value?**
+> Overwrite a key before its first expiry. Read it at the old deadline and again at the new one.
+
+[![In-memory KV Store concept diagram on BuildRound](../../images/diagrams/in-memory-kv-store.svg)](https://www.buildround.in/?detail=in-memory-kv-store)
 
 ## Problem statement
 
@@ -48,8 +55,14 @@ t=13 GET a → missing
 - What breaks if a deleted key reuses version one?
 - How would you persist TTL across restarts?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open In-memory KV Store ↗](https://www.buildround.in/?detail=in-memory-kv-store)** · [Examples and requirements](https://www.buildround.in/guides/in-memory-kv-store)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/in-memory-kv-store). Use the project brief for the exact implementation contract.
+[![In-memory KV Store assignment and deliverables from BuildRound](../../images/briefs/in-memory-kv-store.png)](https://www.buildround.in/?detail=in-memory-kv-store)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Pub/sub broker →](../../machine-coding/pub-sub-broker/)

@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / High-level design (HLD) / 01
+
 # URL shortener
 
-**Medium · 45 minutes**
+**[Practice now on BuildRound · URL Shortener ↗](https://www.buildround.in/?detail=url-shortener)**  ·  [Read the project guide](https://www.buildround.in/guides/url-shortener)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **What if two links claim the same alias?**
+> Try creating the same custom alias for two destinations. Explain which record survives.
+
+[![URL Shortener concept diagram on BuildRound](../../images/diagrams/url-shortener.svg)](https://www.buildround.in/?detail=url-shortener)
 
 ## Problem statement
 
@@ -49,8 +56,14 @@ disable /go, wait 31 seconds, GET /go → 410
 - What happens if a stale cache fill races a purge?
 - How would you absorb a million requests for one alias without counting every click synchronously?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open URL Shortener ↗](https://www.buildround.in/?detail=url-shortener)** · [Examples and requirements](https://www.buildround.in/guides/url-shortener)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/url-shortener). Use the project brief for the exact implementation contract.
+[![URL Shortener assignment and deliverables from BuildRound](../../images/briefs/url-shortener.png)](https://www.buildround.in/?detail=url-shortener)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Distributed rate limiter →](../../high-level-design/rate-limiter/)

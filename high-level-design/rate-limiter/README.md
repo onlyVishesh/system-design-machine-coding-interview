@@ -1,8 +1,15 @@
+[All lessons](../../README.md) / High-level design (HLD) / 02
+
 # Distributed rate limiter
 
-**Easy · 60 minutes**
+**[Practice now on BuildRound · Rate Limiter ↗](https://www.buildround.in/?detail=rate-limiter)**  ·  [Read the project guide](https://www.buildround.in/guides/rate-limiter)
 
-Implementation languages — Python, Java, Go, C++ or TypeScript
+Easy · 60 min  ·  Python, Java, Go, C++ or TypeScript
+
+> **Can three requests pass a two-request limit?**
+> Move the third request across a window boundary and compare the decisions.
+
+[![Rate Limiter concept diagram on BuildRound](../../images/diagrams/rate-limiter.svg)](https://www.buildround.in/?detail=rate-limiter)
 
 ## Problem statement
 
@@ -49,8 +56,14 @@ full bucket, capacity 2, refill 1/s → allow, allow, deny until 10.8
 - How would you bound memory for a million distinct keys?
 - Which endpoints should reject traffic when the quota store is unavailable?
 
-[Return to the problem index](../../README.md)
+## Practice on BuildRound
 
-## Practice
+**[Open Rate Limiter ↗](https://www.buildround.in/?detail=rate-limiter)** · [Examples and requirements](https://www.buildround.in/guides/rate-limiter)
 
-[Practice this topic on BuildRound](https://www.buildround.in/guides/rate-limiter). Use the project brief for the exact implementation contract.
+[![Rate Limiter assignment and deliverables from BuildRound](../../images/briefs/rate-limiter.png)](https://www.buildround.in/?detail=rate-limiter)
+
+Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+
+---
+
+[All lessons](../../README.md) · [Next · Ticket booking →](../../high-level-design/ticket-booking/)

@@ -48,7 +48,3 @@ The lessons here are independent exercises. Parking, elevators, library manageme
 ![Project selection on BuildRound](images/projects.png)
 
 [Try the capacity, caching and sharding experiments](design.md#three-experiments-to-run-before-the-mock) · [Start a timed mock](https://www.buildround.in/tools#mock)
-
----
-
-The original 44 commits were assembled on December 15, 2026, with dates assigned to show the teaching sequence.

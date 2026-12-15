@@ -46,3 +46,5 @@ The lessons here are independent exercises. Parking, elevators, library manageme
 ![BuildRound practice catalog](images/catalog.png)
 
 ![Project selection on BuildRound](images/projects.png)
+
+[Try the capacity, caching and sharding experiments](design.md#three-experiments-to-run-before-the-mock) · [Start a timed mock](https://www.buildround.in/tools#mock)

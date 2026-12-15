@@ -32,3 +32,12 @@ Keep the transition rules in a small domain object. Inject a clock for determini
 - Raw storage = writes/s × seconds retained × bytes per write. Budget separately for replicas, indexes and backups.
 - Stable average in-flight requests ≈ throughput × mean latency in seconds. A p99 latency cannot substitute for the mean.
 
+## Three experiments to run before the mock
+
+Open the [BuildRound practice tools](https://www.buildround.in/tools?utm_source=github&utm_medium=referral&utm_campaign=design_lab). Write down a prediction first.
+
+1. Set the peak multiplier to ten. With 864,000 daily reads and 25,000 bytes per response, expect 100 peak reads per second and 20 Mbps. Which input changes retained storage?
+2. Compare LRU and LFU for A A B C A B with two slots. Both policies miss on C. Only LFU preserves A because its resident count is two. Which policy would age out an old popular key sooner?
+3. Use [the sharding experiment](https://www.buildround.in/tools#sharding) to add a fifth server. Compare one virtual node to 64. Explain why distributing seat IDs evenly cannot fix a spike in demand for one seat.
+
+Finish with the [45-minute mock timer](https://www.buildround.in/tools#mock). Record one decision you could defend with a number and one assumption that needs a load test.

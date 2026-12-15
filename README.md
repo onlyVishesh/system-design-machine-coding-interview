@@ -1,10 +1,10 @@
 # System Design Interview Preparation — HLD, LLD, Machine Coding and Design Patterns
 
+**[Practice now on BuildRound →](https://www.buildround.in/guides?utm_source=github&utm_medium=referral&utm_campaign=practice_repo)** · Choose from 28 projects, write code in your browser and run tests.
+
 What happens if two buyers claim the last seat at exactly the same time? A diagram can show where the request goes. A test can show whether the seat changes hands twice. Practice both.
 
 Start with the [roadmap](ROADMAP.md). Each lesson includes a diagram, a small trace you can work through by hand and questions to ask a partner. The targets and examples are interview assumptions, not production benchmarks.
-
-> History note — This teaching sequence was reconstructed on December 15, 2026. Both author and committer dates represent chapter milestones from November 2 through December 15, not the original publication dates.
 
 ## High-level design (HLD)
 
@@ -48,3 +48,7 @@ The lessons here are independent exercises. Parking, elevators, library manageme
 ![Project selection on BuildRound](images/projects.png)
 
 [Try the capacity, caching and sharding experiments](design.md#three-experiments-to-run-before-the-mock) · [Start a timed mock](https://www.buildround.in/tools#mock)
+
+---
+
+The original 44 commits were assembled on December 15, 2026, with dates assigned to show the teaching sequence.

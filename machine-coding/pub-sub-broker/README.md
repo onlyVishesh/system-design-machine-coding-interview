@@ -2,14 +2,24 @@
 
 # Pub/sub broker
 
-**[Practice now on BuildRound · Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)**  ·  [Read the project guide](https://www.buildround.in/guides/pub-sub-broker)
-
-Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **What if an acknowledgement disappears?**
 > Follow one message through delivery and rejection. Inspect what each subscriber can fetch next.
 
-[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](https://www.buildround.in/?detail=pub-sub-broker)
+[Preview Publish and Subscribe](../../modules/pub-sub-broker/) · Interactive module coming soon
+
+## Learning path · Publish and Subscribe
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | News Topic Directory | Subscriptions | 10 min |
+| 2 | Independent Reader Queues | Ordered delivery | 10 min |
+| 3 | Unsubscribe Without Data Loss | Message lifetime | 10 min |
+| 4 | Delivery Driver Inbox | In-flight messages | 15 min |
+| 5 | Delivery Receipt Tracker | Acknowledgements | 15 min |
+| 6 | Failed Delivery Retry | Requeueing | 15 min |
+| 7 | Slow Consumer Guard | Backpressure | 20 min |
+
+[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](../../modules/pub-sub-broker/)
 
 ## Problem statement
 
@@ -37,33 +47,12 @@ flowchart LR
     B --> Cursors
 ```
 
-## Design considerations
-
-Use absolute offsets and one next offset per subscription. Allow one outstanding message per subscriber. An acknowledgement of the next expected offset advances it by one. Ignore older offsets and reject future ones.
-
-A lost acknowledgement causes redelivery. Consumers that charge money must deduplicate by stable message ID. Retaining every message forever for one disconnected reader needs a policy.
-
-## Sample inputs and outputs
-
-```text
-subscribe A and B, publish X and Y → offsets 0 and 1
-poll A twice → X then X
-ack A 0 twice → next A is Y
-poll B → X
-```
-
 ## Interview follow-up questions
 
 - What happens to a slow subscriber at a retention limit?
 - How could multiple in-flight messages preserve a contiguous acknowledgement boundary?
 
-## Practice on BuildRound
-
-**[Open Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)** · [Examples and requirements](https://www.buildround.in/guides/pub-sub-broker)
-
-[![Pub/Sub Broker assignment and deliverables from BuildRound](../../images/briefs/pub-sub-broker.png)](https://www.buildround.in/?detail=pub-sub-broker)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Browse live modules on BuildRound](https://www.buildround.in/projects?path=learn)
 
 ---
 

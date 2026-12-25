@@ -2,14 +2,22 @@
 
 # Elevator system
 
-**[Related project on BuildRound · Pixel Job Scheduler ↗](https://www.buildround.in/?detail=transform-scheduler)**  ·  [Read the project guide](https://www.buildround.in/guides/transform-scheduler)
-
-Hard · 60 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **When should a car reverse direction?**
 > Practice queue ordering and clock advancement with pixel jobs. Then compare FIFO with the direction-aware elevator dispatcher.
 
-[![Pixel Job Scheduler concept diagram on BuildRound](../../images/diagrams/transform-scheduler.svg)](https://www.buildround.in/?detail=transform-scheduler)
+[Preview Image Job Scheduling](../../modules/transform-scheduler/) · Interactive module coming soon
+
+## Related module · Image Job Scheduling
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | Pixel Grid Validator | Job admission | 10 min |
+| 2 | Photo Rotation Tool | Matrix transforms | 15 min |
+| 3 | Print Shop Queue | First-in, first-out scheduling | 15 min |
+| 4 | Idle Worker Clock | Unused work | 10 min |
+| 5 | Completed Job Register | Job identity | 15 min |
+
+[![Pixel Job Scheduler concept diagram on BuildRound](../../images/diagrams/transform-scheduler.svg)](../../modules/transform-scheduler/)
 
 ## Problem statement
 
@@ -36,34 +44,12 @@ flowchart LR
     CarB --> StopsB[Ordered stops B]
 ```
 
-## Design considerations
-
-Separate assignment from motion. Prefer a car already approaching in the requested direction, then an idle car, then one that must reverse. Break ties by distance and ID.
-
-Drive each car with discrete ticks. Process door close before motion and forbid a move with open doors. Requeue hall calls when a car becomes unavailable.
-
-## Sample inputs and outputs
-
-```text
-A at 6 moving down to 2, B idle at 1
-call 4 up → B assigned
-repeat call 4 up → still one stop
-B reaches 4 → open doors
-rider selects 8 → close doors before moving
-```
-
 ## Interview follow-up questions
 
 - When does direction preference hurt wait times?
 - How would you measure starvation under continuous arrivals?
 
-## Related BuildRound project
-
-**[Open Pixel Job Scheduler ↗](https://www.buildround.in/?detail=transform-scheduler)** · [Examples and requirements](https://www.buildround.in/guides/transform-scheduler)
-
-[![Pixel Job Scheduler assignment and deliverables from BuildRound](../../images/briefs/transform-scheduler.png)](https://www.buildround.in/?detail=transform-scheduler)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Browse live modules on BuildRound](https://www.buildround.in/projects?path=learn)
 
 ---
 

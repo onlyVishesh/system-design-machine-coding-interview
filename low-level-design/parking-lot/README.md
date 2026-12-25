@@ -2,14 +2,24 @@
 
 # Parking lot
 
-**[Related project on BuildRound · Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)**  ·  [Read the project guide](https://www.buildround.in/guides/seat-reservations)
-
-Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **Can two gates assign one space?**
 > Treat each seat as a parking space and try two competing holds. Design vehicle size and pricing rules separately.
 
-[![Seat Reservations concept diagram on BuildRound](../../images/diagrams/seat-reservations.svg)](https://www.buildround.in/?detail=seat-reservations)
+[Start with Cinema Seating Chart →](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fvenue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+## Related module · Seat Reservations
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | [Cinema Seating Chart](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fvenue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Seat numbering | 5 min |
+| 2 | [Cinema Seat Holds](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fhold&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Temporary ownership | 10 min |
+| 3 | [Group Ticket Desk](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fgroup&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Atomic allocation | 15 min |
+| 4 | [Booking Countdown](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Ftimeout&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Hold expiry | 15 min |
+| 5 | [Ticket Confirmation](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fconfirm&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Permanent bookings | 15 min |
+| 6 | [Box Office Cancellations](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fcancel&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Hold lifecycle | 15 min |
+| 7 | [Booking Clock Replay](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fclock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Time validation | 20 min |
+
+[![Seat Reservations concept diagram on BuildRound](../../images/diagrams/seat-reservations.svg)](../../modules/seat-reservations/)
 
 ## Problem statement
 
@@ -35,33 +45,12 @@ flowchart LR
     Lot --> FeePolicy
 ```
 
-## Design considerations
-
-Maintain a sorted set per size keyed by walking distance and space ID. Choose the first compatible size, then the nearest space in that set. Update the free index and ticket together.
-
-Charge two credits per started hour with a one-hour minimum. Freeze the receipt when the ticket closes. A second exit must not release a space now held by someone else.
-
-## Sample inputs and outputs
-
-```text
-enter small car at 09:00 → compact C1, ticket T1
-exit T1 at 10:01 → 4 credits
-enter another car → C1, ticket T2
-repeat exit T1 → same receipt, T2 still active
-```
-
 ## Interview follow-up questions
 
 - How would you reserve accessible spaces?
 - How would you recover the free index from stored tickets?
 
-## Related BuildRound project
-
-**[Open Seat Reservations ↗](https://www.buildround.in/?detail=seat-reservations)** · [Examples and requirements](https://www.buildround.in/guides/seat-reservations)
-
-[![Seat Reservations assignment and deliverables from BuildRound](../../images/briefs/seat-reservations.png)](https://www.buildround.in/?detail=seat-reservations)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Learn](https://www.buildround.in/projects?path=learn&module=seat-reservations&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Practice](https://www.buildround.in/projects?path=practice&module=seat-reservations&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Interview](https://www.buildround.in/projects?path=interview&module=seat-reservations&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
 ---
 

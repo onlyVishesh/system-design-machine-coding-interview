@@ -2,14 +2,22 @@
 
 # Library management
 
-**[Related project on BuildRound · Inventory Ledger ↗](https://www.buildround.in/?detail=inventory-ledger)**  ·  [Read the project guide](https://www.buildround.in/guides/inventory-ledger)
-
-Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **Can one return release two copies?**
 > Use inventory versions to reject a stale update. Model the library’s reader waitlist separately.
 
-[![Inventory Ledger concept diagram on BuildRound](../../images/diagrams/inventory-ledger.svg)](https://www.buildround.in/?detail=inventory-ledger)
+[Start with Warehouse Stock Cards →](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fstock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+## Related module · Inventory Control
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | [Warehouse Stock Cards](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fstock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Composite keys | 10 min |
+| 2 | [Stock Adjustment Desk](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Ffloor&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Balance constraints | 10 min |
+| 3 | [Stock Count Revisions](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fversion&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Version numbers | 10 min |
+| 4 | [Last Item Checkout](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fconflict&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Stale updates | 20 min |
+| 5 | [Warehouse Audit Trail](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Faudit&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Failed writes | 20 min |
+
+[![Inventory Ledger concept diagram on BuildRound](../../images/diagrams/inventory-ledger.svg)](../../modules/inventory-ledger/)
 
 ## Problem statement
 
@@ -35,33 +43,12 @@ flowchart LR
     Circulation --> Holds[Title waitlist]
 ```
 
-## Design considerations
-
-Model Title, Copy, Loan and Hold separately. Keep one active loan per copy. On return, atomically close the loan and reserve the copy for the oldest eligible request.
-
-Use a clock to expire an unclaimed reservation. Guard expiry with the current hold ID so a late timer cannot invalidate a replacement.
-
-## Sample inputs and outputs
-
-```text
-copy C9 loaned to Ana, Ben and Cai waiting
-return L1 at 10:00 → reserve C9 for Ben
-return L1 again → Ben still first
-next day at 10:00 without pickup → offer C9 to Cai
-```
-
 ## Interview follow-up questions
 
 - What if another copy is returned at the same time?
 - How should renewals interact with the queue?
 
-## Related BuildRound project
-
-**[Open Inventory Ledger ↗](https://www.buildround.in/?detail=inventory-ledger)** · [Examples and requirements](https://www.buildround.in/guides/inventory-ledger)
-
-[![Inventory Ledger assignment and deliverables from BuildRound](../../images/briefs/inventory-ledger.png)](https://www.buildround.in/?detail=inventory-ledger)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Learn](https://www.buildround.in/projects?path=learn&module=inventory-ledger&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Practice](https://www.buildround.in/projects?path=practice&module=inventory-ledger&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Interview](https://www.buildround.in/projects?path=interview&module=inventory-ledger&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
 ---
 

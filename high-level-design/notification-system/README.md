@@ -2,14 +2,24 @@
 
 # Notification system
 
-**[Related project on BuildRound · Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)**  ·  [Read the project guide](https://www.buildround.in/guides/pub-sub-broker)
-
-Medium · 50 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **How do you keep a slow subscriber from blocking others?**
 > Use the broker to practice message delivery and acknowledgements. Provider retries and opt-outs belong to the design exercise.
 
-[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](https://www.buildround.in/?detail=pub-sub-broker)
+[Preview Publish and Subscribe](../../modules/pub-sub-broker/) · Interactive module coming soon
+
+## Related module · Publish and Subscribe
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | News Topic Directory | Subscriptions | 10 min |
+| 2 | Independent Reader Queues | Ordered delivery | 10 min |
+| 3 | Unsubscribe Without Data Loss | Message lifetime | 10 min |
+| 4 | Delivery Driver Inbox | In-flight messages | 15 min |
+| 5 | Delivery Receipt Tracker | Acknowledgements | 15 min |
+| 6 | Failed Delivery Retry | Requeueing | 15 min |
+| 7 | Slow Consumer Guard | Backpressure | 20 min |
+
+[![Pub/Sub Broker concept diagram on BuildRound](../../images/diagrams/pub-sub-broker.svg)](../../modules/pub-sub-broker/)
 
 ## Problem statement
 
@@ -37,33 +47,12 @@ flowchart LR
     PushWorker --> Ledger
 ```
 
-## Design considerations
-
-Use a stable key made from event, recipient and channel. Persist delivery intents before acknowledging input. Recheck opt-outs before sending. Apply per-provider backoff with jitter and cap retries.
-
-A timeout may mean the provider accepted a message. Send its idempotency key again when supported. Without that support, explain the tradeoff between possible loss and duplicates.
-
-## Sample inputs and outputs
-
-```text
-event E7, user U4 opts into both → two intents
-push succeeds, email returns 503 → retry email only
-duplicate E7 → no new intents
-U4 opts out before retry → suppress pending email
-```
-
 ## Interview follow-up questions
 
 - How would you prioritize password resets over a newsletter?
 - How much backlog builds up during the outage at 200 emails/s?
 
-## Related BuildRound project
-
-**[Open Pub/Sub Broker ↗](https://www.buildround.in/?detail=pub-sub-broker)** · [Examples and requirements](https://www.buildround.in/guides/pub-sub-broker)
-
-[![Pub/Sub Broker assignment and deliverables from BuildRound](../../images/briefs/pub-sub-broker.png)](https://www.buildround.in/?detail=pub-sub-broker)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Browse live modules on BuildRound](https://www.buildround.in/projects?path=learn)
 
 ---
 

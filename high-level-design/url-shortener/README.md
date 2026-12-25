@@ -2,14 +2,22 @@
 
 # URL shortener
 
-**[Practice now on BuildRound · URL Shortener ↗](https://www.buildround.in/?detail=url-shortener)**  ·  [Read the project guide](https://www.buildround.in/guides/url-shortener)
-
-Medium · 45 min  ·  Python, Java, Go, C++ or TypeScript
-
 > **What if two links claim the same alias?**
 > Try creating the same custom alias for two destinations. Explain which record survives.
 
-[![URL Shortener concept diagram on BuildRound](../../images/diagrams/url-shortener.svg)](https://www.buildround.in/?detail=url-shortener)
+[Start with Concert Poster Links →](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fissue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+## Learning path · URL Shortener
+
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | [Concert Poster Links](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fissue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Two-way lookup | 10 min |
+| 2 | [Newsletter Link Registry](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Freuse&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Exact matches | 10 min |
+| 3 | [Campaign Alias Directory](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Falias&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Name collisions | 15 min |
+| 4 | [Workshop Registration Deadline](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fexpiry&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Link expiry | 10 min |
+| 5 | [Campaign Click Report](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fvisits&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Redirect counts | 15 min |
+
+[![URL Shortener concept diagram on BuildRound](../../images/diagrams/url-shortener.svg)](../../modules/url-shortener/)
 
 ## Problem statement
 
@@ -36,33 +44,12 @@ flowchart LR
     API -->|purge| Edge
 ```
 
-## Design considerations
-
-Seven base62 characters give about 3.52 trillion possibilities. Random identifiers still collide. Insert under a unique constraint and retry generated aliases only. A requested alias collision should be visible to the caller.
-
-Use a 302 and bound the lifetime of every cached redirect by the earlier of expiry and the revocation budget. Purge on disable. A permanent browser redirect can outlive the service’s control.
-
-## Sample inputs and outputs
-
-```text
-create /go for https://example.org → 201 /go
-another owner requests /go → 409
-GET /go → 302 https://example.org
-disable /go, wait 31 seconds, GET /go → 410
-```
-
 ## Interview follow-up questions
 
 - What happens if a stale cache fill races a purge?
 - How would you absorb a million requests for one alias without counting every click synchronously?
 
-## Practice on BuildRound
-
-**[Open URL Shortener ↗](https://www.buildround.in/?detail=url-shortener)** · [Examples and requirements](https://www.buildround.in/guides/url-shortener)
-
-[![URL Shortener assignment and deliverables from BuildRound](../../images/briefs/url-shortener.png)](https://www.buildround.in/?detail=url-shortener)
-
-Use the project brief for the exact input format and grading rules. The worked example above is an independent interview exercise.
+[Learn](https://www.buildround.in/projects?path=learn&module=url-shortener&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Practice](https://www.buildround.in/projects?path=practice&module=url-shortener&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Interview](https://www.buildround.in/projects?path=interview&module=url-shortener&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
 ---
 

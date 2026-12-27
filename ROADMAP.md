@@ -1,26 +1,36 @@
-# How to practice
+# Choose your starting point
 
-1. **Scope the problem.** Write one success case and one failure that would break the product. Name two things you will leave out.
-2. **Draw the write path.** Mark the component that decides success. What happens if it commits but the reply disappears?
-3. **Choose a data model.** Identify the unique key and explain which changes must be atomic.
-4. **Implement one vertical slice.** Start with a failing boundary test. Control the clock and any source of randomness.
-5. **Review your answer.** Trace the same input twice, explain the computational cost and identify the first bottleneck.
+Pick one module and change how you tackle it as you get more comfortable. Here’s how that works for Rate Limiting.
 
-## Three routes through the material
+## Learn
 
-- **Backend design** · Short links, quotas, ticket sales, notifications. For each, explain where stale reads are safe.
-- **Object modeling** · Parking, checkout, elevators, lending. Identify who owns every transition and who can reject it.
-- **Machine coding** · Expiring keys, subscription offsets, reconciliation. Write a command trace before choosing data structures.
+A client has one request left. Two requests arrive together. Which one gets through?
 
-For a 60-minute session, spend 5 minutes clarifying, 10 designing, 30 implementing, 10 testing and 5 explaining one tradeoff.
+[Start with Code Hosting API Token Limits →](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
+| # | Mini-project | Skill | Est. |
+|---|---|---|---|
+| 1 | [Code Hosting API Token Limits](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Request budgets | 5 min |
+| 2 | [Messenger OTP Sending Limits](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fotp&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Fixed windows | 10 min |
+| 3 | [Shared API Gateway](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fclients&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Per-client counters | 15 min |
+| 4 | [Photo App Login Attempt Limits](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Flogin&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Sliding windows | 20 min |
+| 5 | [Maps API Plan Limits](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fmaps&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Token buckets | 20 min |
+| 6 | [Last Slot Checkout](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Frace&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | Concurrent decisions | 30 min |
 
-## Start a session
+## Practice
 
-| Track | Read the lesson | Practice on BuildRound |
-| --- | --- | --- |
-| HLD | [Rate limiter](high-level-design/rate-limiter/) | [Open Rate Limiter](https://www.buildround.in/?detail=rate-limiter) |
-| LLD | [Shopping cart](low-level-design/shopping-cart/) | [Open Shopping Cart](https://www.buildround.in/?detail=shopping-cart) |
-| Machine coding | [Key-value store](machine-coding/key-value-store/) | [Open In-memory KV Store](https://www.buildround.in/?detail=in-memory-kv-store) |
+Can you implement the decision without following a worked example? Pick one skill or attempt the full project. Hints are optional.
 
-[Back to the index](README.md)
+[![Practice a skill or the full Rate Limiter](images/practice.png)](https://www.buildround.in/projects?path=practice&module=rate-limiter&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+[Open Rate Limiting in Practice →](https://www.buildround.in/projects?path=practice&module=rate-limiter&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+## Interview
+
+Ready for a timed round? Go straight to the assessment. Explain how you would keep the same budget across multiple servers. Coaching returns after the attempt.
+
+[![Rate Limiter timed assessment in Interview mode](images/interview.png)](https://www.buildround.in/projects?path=interview&module=rate-limiter&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+[Open Rate Limiting in Interview →](https://www.buildround.in/projects?path=interview&module=rate-limiter&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+[Explore the other modules](README.md) · [Rehearse with a partner](mock-interviews/)

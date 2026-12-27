@@ -26,4 +26,4 @@ Record the first ambiguous requirement, first failing test and one alternative d
 
 [Problem index](../README.md)
 
-[Practice Pub/Sub Broker](https://www.buildround.in/?detail=pub-sub-broker) · [Practice In-memory KV Store](https://www.buildround.in/?detail=in-memory-kv-store)
+[Preview Publish and Subscribe](../modules/pub-sub-broker/) · [Practice In-memory KV Store](https://www.buildround.in/projects?path=practice&module=in-memory-kv-store&utm_source=github&utm_medium=referral&utm_campaign=module_path)

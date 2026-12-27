@@ -1,18 +1,14 @@
-# From diagram to executable test
+# Can a late payment take someone else’s seat?
 
-I am working on BuildRound to make it easier to rehearse the step between explaining an architecture and implementing one part of it. Here is the experiment behind the project.
+Ana holds seat C7. Her payment is delayed. Ben tries to reserve the same seat before Ana’s confirmation arrives.
 
-Take the last-seat design. Draw a box around the booking service and leave every other service outside the exercise. Feed it these commands.
+| Event | What would you check? |
+|---|---|
+| Ana requests C7 | How do you identify this hold? |
+| The deadline arrives | Is the seat available at that exact instant? |
+| Ben requests C7 | Which value tells you whether the owner changed? |
+| Ana’s payment arrives | Can a late callback confirm the wrong booking? |
 
-| Command | Expected result | What it tests |
-| --- | --- | --- |
-| Hold C7 for Ana | Return H1 | A hold has its own identity |
-| Advance the clock to expiry | C7 becomes claimable | Boundary semantics |
-| Hold C7 for Ben | Return H2 | A seat can change hands |
-| Confirm H1 | Reject, leave H2 intact | Stale callbacks cannot steal ownership |
+[Explore the seven mini-projects](modules/seat-reservations/) · [Practice Seat Reservations on BuildRound →](https://www.buildround.in/projects?path=practice&module=seat-reservations&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
-A useful practice workspace should let you keep the diagram, run the trace and compare the result to your original assumption. You can also do this on paper. Hide the expected column and predict the state after each command.
-
-[Read the full ticket problem](high-level-design/ticket-booking/)
-
-[Development notes](progress.md)
+[Read the interview prompt](high-level-design/ticket-booking/) · [Development notes](progress.md)

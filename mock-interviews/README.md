@@ -20,4 +20,4 @@ Score each row from zero to two. Zero means missed, one means explained after pr
 
 [Detailed solution](../design.md) · [Problem index](../README.md)
 
-[Open Seat Reservations](https://www.buildround.in/?detail=seat-reservations) · [Start the interview timer](https://www.buildround.in/tools#mock)
+[Open Seat Reservations](https://www.buildround.in/projects?path=interview&module=seat-reservations&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [Start the interview timer](https://www.buildround.in/tools#mock)

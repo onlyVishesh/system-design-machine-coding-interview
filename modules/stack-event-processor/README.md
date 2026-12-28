@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Stack Trace Reconstruction concept diagram](../../images/diagrams/stack-event-processor.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

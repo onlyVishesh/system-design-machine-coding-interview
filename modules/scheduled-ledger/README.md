@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Scheduled Payments concept diagram](../../images/diagrams/scheduled-ledger.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

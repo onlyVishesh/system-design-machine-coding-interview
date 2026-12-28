@@ -1,3 +1,5 @@
+[![BuildRound — Learn system design by building it. Learn, Practice and Interview.](images/buildround.jpg)](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
 # System Design Interview Practice & Machine Coding
 
 **Two requests hit two servers. Both see one slot left. Can both get through?**
@@ -5,8 +7,6 @@
 [Try the first Rate Limiting exercise on BuildRound →](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [See all six steps](modules/rate-limiter/)
 
 Use this guide to pick a problem. On [BuildRound](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path), you can work through an interactive example, write code in your browser and test it against real cases.
-
-[![BuildRound learning paths with Learn, Practice and Interview options](images/paths.png)](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
 ## Start here
 
@@ -20,20 +20,18 @@ Use this guide to pick a problem. On [BuildRound](https://www.buildround.in/proj
 
 ## Six live modules
 
-Choose a module to preview its steps, or open the first exercise directly. The examples are free to explore.
+Select a diagram to try the first exercise on BuildRound. Select the module name to preview all the steps here.
 
-| Module | Mini-projects | Start on BuildRound |
-|---|---:|---|
-| [Shopping Cart](modules/shopping-cart/) | 4 | [Start with Corner Shop Receipt →](https://www.buildround.in/paths/backend-system-design/example?lesson=shopping-cart%2Freceipt&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
-| [URL Shortener](modules/url-shortener/) | 5 | [Start with Concert Poster Links →](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fissue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
-| [In-memory KV Store](modules/in-memory-kv-store/) | 6 | [Start with Profile Settings Store →](https://www.buildround.in/paths/backend-system-design/example?lesson=in-memory-kv-store%2Fsettings&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
-| [Rate Limiting](modules/rate-limiter/) | 6 | [Start with Code Hosting API Token Limits →](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
-| [Inventory Control](modules/inventory-ledger/) | 5 | [Start with Warehouse Stock Cards →](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fstock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
-| [Seat Reservations](modules/seat-reservations/) | 7 | [Start with Cinema Seating Chart →](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fvenue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
+| [![Shopping Cart concept diagram](images/diagrams/shopping-cart.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=shopping-cart%2Freceipt&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[Shopping Cart](modules/shopping-cart/)**<br>4 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=shopping-cart%2Freceipt&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | [![URL Shortener concept diagram](images/diagrams/url-shortener.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fissue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[URL Shortener](modules/url-shortener/)**<br>5 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=url-shortener%2Fissue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
+|:---:|:---:|
+| [![In-memory KV Store concept diagram](images/diagrams/in-memory-kv-store.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=in-memory-kv-store%2Fsettings&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[In-memory KV Store](modules/in-memory-kv-store/)**<br>6 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=in-memory-kv-store%2Fsettings&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | [![Rate Limiting concept diagram](images/diagrams/rate-limiter.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[Rate Limiting](modules/rate-limiter/)**<br>6 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
+| [![Inventory Control concept diagram](images/diagrams/inventory-ledger.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fstock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[Inventory Control](modules/inventory-ledger/)**<br>5 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=inventory-ledger%2Fstock&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) | [![Seat Reservations concept diagram](images/diagrams/seat-reservations.svg)](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fvenue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)<br>**[Seat Reservations](modules/seat-reservations/)**<br>7 steps<br>[Start lesson →](https://www.buildround.in/paths/backend-system-design/example?lesson=seat-reservations%2Fvenue&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) |
 
 ## From one counter to a distributed rate limiter
 
-Start with a single API key. Add time, separate clients and concurrent requests one decision at a time.
+A build script needs three files. Its API token has two slots. After the first download, what happens to the next two requests?
+
+[![Interactive API token exercise with one spent slot, one free slot and a choice of predictions](images/api-token.png)](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
 | # | Mini-project | Skill | Est. |
 |---|---|---|---|

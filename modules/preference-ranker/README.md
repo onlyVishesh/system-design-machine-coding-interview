@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Preference Ranking concept diagram](../../images/diagrams/preference-ranker.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

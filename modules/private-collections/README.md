@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Private Collections concept diagram](../../images/diagrams/private-collections.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

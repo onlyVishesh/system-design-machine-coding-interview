@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Transaction Views concept diagram](../../images/diagrams/transaction-view.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

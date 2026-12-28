@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Sales Analytics concept diagram](../../images/diagrams/sales-analytics.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

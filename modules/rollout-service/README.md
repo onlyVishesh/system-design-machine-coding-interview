@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Feature Rollouts concept diagram](../../images/diagrams/rollout-service.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

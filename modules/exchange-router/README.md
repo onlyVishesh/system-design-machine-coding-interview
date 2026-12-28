@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Exchange Routing concept diagram](../../images/diagrams/exchange-router.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

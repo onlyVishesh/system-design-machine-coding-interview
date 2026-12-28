@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Payment Reconciliation concept diagram](../../images/diagrams/payment-reconciler.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

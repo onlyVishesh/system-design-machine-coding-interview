@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Return Risk Scoring concept diagram](../../images/diagrams/return-risk-engine.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Subscription Delivery concept diagram](../../images/diagrams/subscription-inbox.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

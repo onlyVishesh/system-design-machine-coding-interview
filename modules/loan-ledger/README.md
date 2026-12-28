@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Loan Lifecycle concept diagram](../../images/diagrams/loan-ledger.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

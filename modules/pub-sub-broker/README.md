@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Publish and Subscribe concept diagram](../../images/diagrams/pub-sub-broker.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

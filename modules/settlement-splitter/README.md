@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Settlement Splitting concept diagram](../../images/diagrams/settlement-splitter.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

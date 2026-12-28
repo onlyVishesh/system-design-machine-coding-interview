@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Event Eligibility concept diagram](../../images/diagrams/event-rule-engine.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

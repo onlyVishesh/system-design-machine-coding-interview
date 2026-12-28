@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Image Job Scheduling concept diagram](../../images/diagrams/transform-scheduler.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

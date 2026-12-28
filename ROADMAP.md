@@ -2,6 +2,8 @@
 
 Pick one module and change how you tackle it as you get more comfortable. Here’s how that works for Rate Limiting.
 
+[![BuildRound learning paths with Learn, Practice and Interview options](images/paths.png)](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
 ## Learn
 
 A client has one request left. Two requests arrive together. Which one gets through?

@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Tool Call Coordination concept diagram](../../images/diagrams/tool-execution-coordinator.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

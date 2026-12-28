@@ -6,6 +6,8 @@
 
 **Coming to BuildRound** · This outline previews a future module. [Browse the live modules](../../README.md#start-here).
 
+![Return Policies concept diagram](../../images/diagrams/return-policy-evaluator.svg)
+
 ## Mini-projects
 
 | # | Mini-project | Skill | Est. |

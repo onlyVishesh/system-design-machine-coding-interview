@@ -1,14 +1,24 @@
 [![BuildRound — Learn system design by building it. Learn, Practice and Interview.](images/buildround.jpg)](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
 
-# System Design Interview Practice & Machine Coding
+# System Design, LLD & Machine Coding Interview Practice
 
-**Two requests hit two servers. Both see one slot left. Can both get through?**
+**DSA round cleared. Can you build a working feature in 45 minutes?**
 
-[Try the first Rate Limiting exercise on BuildRound →](https://www.buildround.in/paths/backend-system-design/example?lesson=rate-limiter%2Fapi-token&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) · [See all six steps](modules/rate-limiter/)
+Imagine you’re building a ticket booking service. A customer’s payment arrives after their seat hold expires. Someone else has already claimed the seat. What should your code do?
 
-Use this guide to pick a problem. On [BuildRound](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path), you can work through an interactive example, write code in your browser and test it against real cases.
+[Try the 45-minute mock interview](mock.md) or [start with a 5-minute Shopping Cart exercise on BuildRound](https://www.buildround.in/paths/backend-system-design/example?lesson=shopping-cart%2Freceipt&path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path).
 
-## Start here
+## Which round are you preparing for?
+
+| Round | Start here | What to practice |
+|---|---|---|
+| Machine coding | [Seat reservations](mock.md) | Implement a hold, handle retries and test two buyers competing for one seat. |
+| Low-level design (LLD) | [Shopping cart](low-level-design/shopping-cart/) | Decide which class owns the receipt and what happens when an item is removed and added again. |
+| High-level design (HLD) | [URL shortener](high-level-design/url-shortener/) | Design the write path so two customers can’t claim the same custom alias. |
+
+## Practice in the browser
+
+I built [BuildRound](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path) so you can work through an example, write your implementation and run tests. Pick a starting point based on how much help you want.
 
 | What do you want to do? | Try it with Rate Limiting |
 |---|---|
@@ -126,3 +136,9 @@ A build script needs three files. Its API token has two slots. After the first d
 | Rehearse with a partner | [Company preparation](company-preparation/) · [Scored mock rounds](mock-interviews/) · [45-minute timer](https://www.buildround.in/tools#mock) |
 
 [Explore the learning paths on BuildRound →](https://www.buildround.in/projects?path=learn&utm_source=github&utm_medium=referral&utm_campaign=module_path)
+
+## Contribute a practice question
+
+What follow-up made you rethink a design? [Suggest a practice question](https://github.com/onlyVishesh/system-design-machine-coding-interview/issues/new?template=practice-question.md) with a small example and the decision you want someone to explain.
+
+If a prompt is unclear or a lesson opens the wrong exercise, [report a problem](https://github.com/onlyVishesh/system-design-machine-coding-interview/issues/new?template=lesson-feedback.md). Corrections are welcome as pull requests too.
